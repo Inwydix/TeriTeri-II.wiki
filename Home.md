@@ -1,5 +1,19 @@
+# 🌻 TeriTeri II
+
 TeriTeri is a Discord bot made using the Bot Designer For Discord (BDFD) app. She is a fanbot made for the TeriTeriCult, insipired by Theresa Apocalypse and the features of the Honkai Impact 3rd game.
 Her commands are mostly made for having fun while playing with them, but she also includes a lot of different features that can be useful to anyone
+
+# 📖 History 
+
+> The very first version of this bot was made by The Zermiste for the TeriTeriCult server in summer 2021. It was a pretty basic bot with an economy system based on the Honkai Impact 3rd game
+
+> After this happened, I created her little sister, Festive✩TeRiRi, in Halloween 2021. This bot's only purpose was to make events during world wide festivities to 1. make up for the lack of updates TeriTeri had and 2. make memories with the others and have fun while doing so!
+> As time passed, Festive✩TeRiRi kept growing into a big festive bot, while TeriTeri was a little neglected
+
+> The second version of the TeriTeri bot was made by both of us, The Zermiste and I. It took a long time (from christmas 2021 to summer 2022) to complete due to irl things, but it was worth it as it was a big update that made her feel like a complete new bot. We added a whole gacha system and stigmas that gave boosts and benefits to who equipped them, between a lot more of stuff, like a role shop and the first bank milestones
+
+> On summer 2022, the TeriTeriCult server was nuked. We created a new one, but The Zermiste refused to come with us. Since then, I'm the one and only bot dev, who keeps the bot alive and updated.
+> She has changed a lot since she is on my hands, with constant updates and Festive✩TeRiRi and her being fusioned into one, but I will continue to evolve her into the beautiful 🦋 butterfly 🦋 she is destined to be
 
 # 🛠 BDFD
 
