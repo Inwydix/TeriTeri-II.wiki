@@ -30,9 +30,9 @@ Bot Designer For Discord is an app that uses its own language to help you create
 
 ## 🧰 Making a command in BDFD 
 
-To make a command in BDFD  you just need to, first, create a bot, and then, click on the "create command" button that appears at the bottom of the screen. There are some checkboxes you can check to help you make a command if you like it
+To make a command in BDFD  you just need to, once you have created your bot, click on the "command creator" button that appears at the bottom of the commands screen. There are some checkboxes you can check to help you make a command if you like it
 
-You need to add a trigger and, once you have it,  you are ready to code 🙂 
+You should add a trigger and, once you have it, click on the "create command" button and you are ready to code 
 
 ## 🔀 Variables
 
