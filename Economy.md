@@ -9,7 +9,7 @@ The Tericoins are the basic currency of the economic system. They can be easily 
 Do errands to ear tericoins! 
 They can be 1-3-6-9-12 hours long and, the more time it lasts, the more rewards it gives :sparkles:
 
-# Workeres
+# Workers
 Use your tericoins to hire workers and get special boosts. There are 3 kinds of workers, and each one has their own boost:
 
 · Level 1 workers
